@@ -1,0 +1,23 @@
+================================================================================
+SISTEMA PET - RELATÓRIO: TODOS OS CLIENTES E SEUS ANIMAIS
+Gerado em: 29/11/2026 20:27
+================================================================================
+
+Cliente: Ana Souza   |   CPF: 529.982.247-25
+    Animal              Raça                        Nascimento
+    Mel                 Siamês (Gato)               22/05/2019
+    Thor                Labrador (Cachorro)         10/11/2020
+--------------------------------------------------------------------------------
+Cliente: Bruno Lima   |   CPF: 111.444.777-35
+    Animal              Raça                        Nascimento
+    Bidu                Vira-lata (Cachorro)        03/03/2021
+--------------------------------------------------------------------------------
+Cliente: Carla Mendes   |   CPF: 123.456.789-09
+    Animal              Raça                        Nascimento
+    Nina                Persa (Gato)                28/11/2018
+--------------------------------------------------------------------------------
+Cliente: Miguel   |   CPF: 224.948.727-82
+    Animal              Raça                        Nascimento
+    Bebel               Labrador (Cachorro)         13/02/2012
+--------------------------------------------------------------------------------
+Total de clientes: 4   |   Total de animais: 5
